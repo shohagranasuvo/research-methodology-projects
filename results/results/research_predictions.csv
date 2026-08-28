@@ -1,0 +1,12 @@
+Timestamp,Text,Prediction,Non-depression Probability,Depression Probability,Confidence
+2026-08-23T01:03:08,Shobai amar pashe thakleo keno jani nijeke onek eka lage.,Depression,0.002410,0.997590,0.997590
+2026-08-23T01:03:54,Shobai amar pashe thakleo keno jani nijeke onek eka lage.,Depression,0.002410,0.997590,0.997590
+2026-08-23T01:04:54,Shobai amar pashe thakleo keno jani nijeke onek eka lage.,Depression,0.002410,0.997590,0.997590
+2026-08-23T01:05:39,"আগে যেসব কাজ করতে খুব ভালো লাগত, এখন সেগুলোর প্রতিও কোনো আগ্রহ নেই।",Depression,0.017580,0.982420,0.982420
+2026-08-23T01:11:41,Ghum theke uthtei iccha kore na. Kono kaj korar motivation pai na.,Depression,0.017874,0.982126,0.982126
+2026-08-23T01:16:50,"CGPA 3.97, কিন্তু নিজের কাছে মনে হয় এটা শুধু একটা সংখ্যা। সবাই congratulation দেয়, আর আমি পরের semester কী হবে সেটা নিয়ে চিন্তা করি।",Non-depression,0.978778,0.021222,0.978778
+2026-08-23T01:18:25,"CGPA 3.98, kintu nijer kache mone hoy eta shudhu ekta number. Shobai congratulate kore, ar ami next semester ki hobe seta niye chinta kori",Depression,0.011672,0.988328,0.988328
+2026-08-23T01:22:34,"Love life ekhon zero, but life zero na! AIUB-e porashona, friends ar future goals niye ami onek excited",Depression,0.018766,0.981234,0.981234
+2026-08-23T01:23:10,"IUB-e onek couple dekhi, but amar nijer kono relationship nai. Tobuo amar kono regret nai, right now I am focusing on myself",Depression,0.002247,0.997753,0.997753
+2026-08-23T01:23:22,still happy,Depression,0.356468,0.643532,0.643532
+2026-08-23T01:23:33,ami onek happy,Non-depression,0.611274,0.388726,0.611274
