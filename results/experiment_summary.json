@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "model_ids": {
+    "proposed_backbone": "FacebookAI/xlm-roberta-base",
+    "muril": "google/muril-base-cased",
+    "banglishbert": "csebuetnlp/banglishbert",
+    "banglabert": "csebuetnlp/banglabert"
+  },
+  "max_len": 256,
+  "batch_size": 4,
+  "gradient_accumulation": 2,
+  "epochs_main": 3,
+  "epochs_baseline": 2,
+  "loss_weights": {
+    "contrastive": 0.1,
+    "consistency": 0.1,
+    "auxiliary": 0.3,
+    "contrastive_temperature": 0.07
+  },
+  "primary_test_bangla": {
+    "accuracy": 0.9073,
+    "macro_precision": 0.9074,
+    "macro_recall": 0.9073,
+    "macro_f1": 0.9073,
+    "auroc": 0.97,
+    "auprc": 0.9694
+  },
+  "primary_test_banglish": {
+    "accuracy": 0.8681,
+    "macro_precision": 0.8681,
+    "macro_recall": 0.8681,
+    "macro_f1": 0.8681,
+    "auroc": 0.9444,
+    "auprc": 0.9453
+  },
+  "cross_script_prediction_agreement": 0.8995892286627111,
+  "cross_script_probability_gap": 0.09819734841585159,
+  "cross_script_f1_gap": 0.03925513135107961
+}
