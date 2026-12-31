@@ -2,6 +2,10 @@
 
 Research notebooks, datasets, and experiments created for research-methodology coursework. The repository includes work involving Bangla/Banglish text processing, dataset preparation, and exploratory analysis.
 
+[![The same phrase in Bangla and Banglish, then a model's scores for both.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 ## Contents
 
 - `code/` — supporting scripts
